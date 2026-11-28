@@ -1,0 +1,6 @@
+node_modules/
+dist/
+tests/
+previews/
+README.md
+package-lock.json

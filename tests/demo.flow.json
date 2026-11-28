@@ -1,0 +1,58 @@
+{
+  "steps": [
+    {
+      "tap": "result",
+      "expect": {
+        "text": "Все по местам"
+      }
+    },
+    {
+      "tap": "export",
+      "expect": {
+        "text": "998,40 ₽"
+      }
+    },
+    {
+      "tap": "copy",
+      "expect": {
+        "text": "Текст скопирован"
+      }
+    },
+    {
+      "tap": "back"
+    },
+    {
+      "tap": "back"
+    },
+    {
+      "tap": "tab-cars"
+    },
+    {
+      "tap": "toggle-volvo"
+    },
+    {
+      "tap": "tab-home"
+    },
+    {
+      "tap": "result",
+      "expect": {
+        "text": "Без места: Алина Т."
+      }
+    },
+    {
+      "tap": "fix-cars"
+    },
+    {
+      "tap": "toggle-volvo"
+    },
+    {
+      "tap": "tab-home"
+    },
+    {
+      "tap": "result",
+      "expect": {
+        "text": "Все по местам"
+      }
+    }
+  ]
+}

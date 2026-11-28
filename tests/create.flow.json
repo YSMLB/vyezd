@@ -1,0 +1,112 @@
+{
+  "steps": [
+    {
+      "tap": "all-trips"
+    },
+    {
+      "tap": "new-trip"
+    },
+    {
+      "tap": "save",
+      "expect": {
+        "text": "Укажите название"
+      }
+    },
+    {
+      "type": "title",
+      "text": "Летний сбор"
+    },
+    {
+      "type": "origin",
+      "text": "Пермь"
+    },
+    {
+      "type": "destination",
+      "text": "Кунгур"
+    },
+    {
+      "type": "km",
+      "text": "100"
+    },
+    {
+      "type": "fuel",
+      "text": "60"
+    },
+    {
+      "tap": "save",
+      "expect": {
+        "text": "Летний сбор"
+      }
+    },
+    {
+      "tap": "tab-team"
+    },
+    {
+      "tap": "add-person"
+    },
+    {
+      "type": "names",
+      "text": "Олег, Ира"
+    },
+    {
+      "tap": "save",
+      "expect": {
+        "text": "Олег"
+      }
+    },
+    {
+      "tap": "tab-cars"
+    },
+    {
+      "tap": "add-car"
+    },
+    {
+      "type": "model",
+      "text": "Lada"
+    },
+    {
+      "type": "driver",
+      "text": "Катя"
+    },
+    {
+      "tap": "save",
+      "expect": {
+        "text": "Lada"
+      }
+    },
+    {
+      "tap": "tab-home"
+    },
+    {
+      "tap": "gear"
+    },
+    {
+      "tap": "add-bag"
+    },
+    {
+      "type": "bag-name",
+      "text": "Мячи"
+    },
+    {
+      "tap": "save",
+      "expect": {
+        "text": "Мячи"
+      }
+    },
+    {
+      "tap": "back"
+    },
+    {
+      "tap": "result",
+      "expect": {
+        "text": "Все по местам"
+      }
+    },
+    {
+      "tap": "export",
+      "expect": {
+        "text": "160 ₽"
+      }
+    }
+  ]
+}
